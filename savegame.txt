@@ -1,0 +1,23 @@
+2
+A,1500,0,false,false
+B,1500,0,false,false
+Início,0,0,null
+Dinf,300,50,null
+Sorte ou Azar,0,0,null
+Campus Botanico,400,70,null
+Centro de CWB,160,80,null
+Prisão,0,0,null
+Mansao do Guedes,1000,120,null
+Sorte ou Azar,0,0,null
+Casa de apostas,700,130,null
+Bar do Pedrão,250,50,null
+Parada Livre,0,0,null
+Batcaverna,750,100,null
+Sorte ou Azar,0,0,null
+Casinhas,350,50,null
+Casa do CR7,1000,200,null
+Vá para Prisão,0,0,null
+Estadio do Coxa,350,40,null
+Caad,250,30,null
+Sorte ou Azar,0,0,null
+Shed Club,650,85,null
